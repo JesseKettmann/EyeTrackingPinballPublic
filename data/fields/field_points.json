@@ -1,0 +1,28 @@
+{
+  "field_jurassic_park": {
+    "cms_per_pixel": 0.1001926782273603,
+    "points": [
+      [
+        544,
+        1252
+      ],
+      [
+        25,
+        109
+      ]
+    ]
+  },
+  "field_mandalorian": {
+    "cms_per_pixel": 0.10236220472440945,
+    "points": [
+      [
+        578,
+        1212
+      ],
+      [
+        70,
+        93
+      ]
+    ]
+  }
+}
